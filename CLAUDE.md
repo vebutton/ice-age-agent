@@ -101,7 +101,9 @@ Primarily prompt-driven — Sage's intelligence lives in `prompts/system_prompt.
 
 > Forward-looking operating context only. Backward-looking archaeology (what got done thread-by-thread, decisions articulated, commits) lives in `docs/session-state.md` — consult on demand.
 
-**Last:** 2026-11-28. **Hetzner VPS joined the tailnet; Plane ("hangar") is now tailnet-only via Tailscale Serve; Plane MCP connected on the M4** (local scope, hangar folder only). **Hermes placement decided: Studio, dedicated `hermes` user, native.** Goal set: Claude plans, Qwen builds, Hermes orchestrates a small Mac app. See the Plane + Hermes block in open items.
+**Last:** 2026-11-29 → 11-30. **Three pipeline projects being bootstrapped: agora (Hermes + OpenCode ops), Volume2D first, SlateBook second.** Sage answered agora's concept asks (`local/20261129-ice-age-response-studio-agents.md`) and edited its concept doc. OpenCode runs native under a `coder` user inside agora (no Linux container: the apps need `xcodebuild`). `hermes` user created by agora; Hermes pinned v0.23.5. See the Plane + Hermes block and pickup 1c.
+
+**Prior:** 2026-11-28. **Hetzner VPS joined the tailnet; Plane ("hangar") is now tailnet-only via Tailscale Serve; Plane MCP connected on the M4** (local scope, hangar folder only). **Hermes placement decided: Studio, dedicated `hermes` user, native.** Goal set: Claude plans, Qwen builds, Hermes orchestrates a small Mac app. See the Plane + Hermes block in open items.
 
 **Prior:** 2026-11-27 (short). No Black Friday UPS deals; APC BGM1500B weighed and passed over. **UPS plan: CyberPower CP1500PFCLCD on Cyber Monday (11-30)** (pickup step 2).
 
