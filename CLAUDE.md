@@ -267,6 +267,6 @@ Primarily prompt-driven — Sage's intelligence lives in `prompts/system_prompt.
 9. Shared work skills repo — continue uploads (`CLAUDE.local.md` → Skill upload candidates).
 10. **Trust-pass container (podman, M4)** — when Vince builds it, run the Macalla pass first, using `vault/2026-11-07-untrusted-repo-trust-pass.md`. Until then, don't open Macalla in OpenCode.
 
-**Launch:** `source .env.local && claude` from the project root. Planned: ansible-vault the env file and run `ANSIBLE_VAULT_PASSWORD_FILE=~/.vault_pass eval "$(ansible-vault view .env.local.vault)"` first.
+**Launch:** `source .env.local && claude` from the project root. Planned: ansible-vault the env file and run `ANSIBLE_VAULT_PASSWORD_FILE=~/.vault_pass eval "$(ansible-vault view .env.local.vault)"` first. **Launched over SSH (e.g. Air → M4):** the login keychain is locked, so `git push` / `gh` fail (`-25308`, "token invalid"). Run `! security unlock-keychain ~/Library/Keychains/login.keychain-db` first; `pbcopy` also doesn't reach the remote Mac's user, so show text in chat instead.
 
 Full archaeology: `docs/session-state.md` — consult when prior-thread depth, decision reasoning, or ruled-out paths are needed.
